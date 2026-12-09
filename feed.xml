@@ -1,12 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
   xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
-  xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Notas de digging</title>
     <link>https://ikekres.github.io/notas-digging/</link>
     <description>Notas de audio para acompañar una playlist de digging.</description>
     <language>es</language>
+    <atom:link href="https://ikekres.github.io/notas-digging/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Iker</itunes:author>
     <itunes:owner>
       <itunes:email>crespofresco@gmail.com</itunes:email>
