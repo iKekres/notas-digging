@@ -116,5 +116,14 @@
       <itunes:duration>33</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <guid isPermaLink="false">c-gorgon-012</guid>
+      <title>Horsepower Productions - Gorgon Sound (In Fine Style)</title>
+      <description>El que suena ahora es Gorgon Sound, de Horsepower Productions, del álbum In Fine Style, de 2002, en Tempa. Ese disco se ha descrito como el nacimiento del dubstep. Horsepower empezó como un colectivo de garage experimental, pero fueron sus versiones instrumentales, minimalistas, con percusión intrin</description>
+      <pubDate>Thu, 10 Dec 2026 13:33:41 -0000</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/GorgonSound.mp3" length="394101" type="audio/mpeg"/>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
