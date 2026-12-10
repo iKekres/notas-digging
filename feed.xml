@@ -18,10 +18,64 @@
     <itunes:category text="Music"/>
     <itunes:type>episodic</itunes:type>
     <item>
-      <guid isPermaLink="false">0a-001</guid>
-      <title>0A-intro</title>
+      <guid isPermaLink="false">c-kahn-001</guid>
+      <title>Kahn - Jouhatsu</title>
+      <description>Jouhatsu, de Kahn, del álbum Past Life, que salió en mayo de 2026 en Deep Medi. Kahn, de Bristol, dijo que quería volver al sonido de sus primeros tiempos con este disco, pero con algo contemporáneo.</description>
+      <pubDate>Thu, 10 Dec 2026 07:05:00 -0000</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/Kahn.mp3" length="242733" type="audio/mpeg"/>
+      <itunes:duration>15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <guid isPermaLink="false">c-burial-002</guid>
+      <title>Burial - Archangel (Untrue)</title>
+      <description>Archangel es de Untrue, el segundo disco de Burial, de 2007, en Hyperdub. Te hablo sobre todo del álbum: de esta pista, una reseña de la BBC dice solo que suena ominosa. Burial seguía siendo anónimo, y el disco vuelve al garage de los noventa, más oscuro, con reverb y voces manipuladas. Dos críticos</description>
+      <pubDate>Thu, 10 Dec 2026 07:04:00 -0000</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/Burial.mp3" length="433197" type="audio/mpeg"/>
+      <itunes:duration>27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <guid isPermaLink="false">c-night-003</guid>
+      <title>Benga y Coki - Night</title>
+      <description>Night, de Benga y Coki. Coki viene de DMZ, la fiesta de Brixton. Fue el sencillo de dubstep más vendido de 2007, según una revista de la época, y mucha gente recuerda ese pitido que baja, como un canto de pájaro. Apareció en la primavera de 2007 y se editó oficialmente a principios de 2008. Benga di</description>
+      <pubDate>Thu, 10 Dec 2026 07:03:00 -0000</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/Night.mp3" length="426285" type="audio/mpeg"/>
+      <itunes:duration>26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <guid isPermaLink="false">c-mala-004</guid>
+      <title>Mala - Anti War Dub</title>
+      <description>Anti War Dub, de Mala, con la voz de Spen G. Mala la empezó en 2004, con solo el bajo y la voz, y nueve meses después le salió el ritmo. Salió por DMZ, la fiesta de Brixton con sistema de sonido de dub. Escucha cómo el mensaje de paz se apoya en el bajo, no en la melodía.</description>
+      <pubDate>Thu, 10 Dec 2026 07:02:00 -0000</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/Mala.mp3" length="335277" type="audio/mpeg"/>
+      <itunes:duration>20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <guid isPermaLink="false">c-comparacion-005</guid>
+      <title>Comparación: Eskimo y Midnight Request Line</title>
+      <description>Acabas de oír Eskimo, de Wiley, y ahora va Midnight Request Line, de Skream. Escucha la diferencia. Eskimo suena frío, con sintetizadores como de nave espacial, un bajo que retumba y ritmos bruscos, hechos para que un MC rapee encima. Midnight Request Line es más mínimo: un bajo grave que domina, un</description>
+      <pubDate>Thu, 10 Dec 2026 07:01:00 -0000</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/comparacion.mp3" length="605613" type="audio/mpeg"/>
+      <itunes:duration>37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <guid isPermaLink="false">0b-006</guid>
+      <title>Contexto: garage, grime y dubstep</title>
+      <description>Para situarte: el UK garage, de los noventa, es la base. Ritmos con swing y voces cortadas, hacia 130 beats por minuto. De ahí salen dos hijos, los dos de Londres, a principios de los 2000. El grime nace como reacción al garage más pop: MCs rapeando sobre ritmos secos y agresivos, hacia 140. El dubs</description>
+      <pubDate>Thu, 10 Dec 2026 07:00:00 -0000</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/0B-contexto.mp3" length="701613" type="audio/mpeg"/>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <guid isPermaLink="false">0a-007</guid>
+      <title>Intro: esto es dubstep comentado</title>
       <description>Esto es dubstep comentado. Suena tu playlist de dubstep y, antes de algunos temas, una voz cuenta de dónde viene, quién lo hizo o por qué importa. No es una clase ni una versión oficial: es un punto de partida, con fuentes, que tú contrastas y corriges.</description>
-      <pubDate>Tue, 08 Dec 2026 20:23:20 -0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 19:23:20 -0000</pubDate>
       <enclosure url="https://ikekres.github.io/notas-digging/episodios/0A-intro.mp3" length="293805" type="audio/mpeg"/>
       <itunes:duration>18</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
