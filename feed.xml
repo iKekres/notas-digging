@@ -18,12 +18,12 @@
     <itunes:category text="Music"/>
     <itunes:type>episodic</itunes:type>
     <item>
-      <guid isPermaLink="false">0a-001</guid>
-      <title>Intro: esto es dubstep comentado</title>
-      <description>Esto es dubstep comentado. Suena tu playlist de dubstep y, antes de algunos temas, una voz cuenta de dónde viene, quién lo hizo o por qué importa. No es una clase ni una versión oficial: es un punto de partida, con fuentes, que tú contrastas y corriges.</description>
-      <pubDate>Tue, 08 Dec 2026 19:23:20 -0000</pubDate>
-      <enclosure url="https://ikekres.github.io/notas-digging/episodios/0A-intro.mp3" length="293805" type="audio/mpeg"/>
-      <itunes:duration>18</itunes:duration>
+      <guid isPermaLink="false">nota-al-dia-2026-12-10</guid>
+      <title>Nota al día · 2026-12-10</title>
+      <description>Primera actualización de Notas de digging. Repasamos Past Life de Kahn, Revenge de MYTHM, Comfy de Wraz con Rakjay, Gorgon Sound de Horsepower Productions y el sello White Peach. Salen Eskimo, Chasm y Swang. La comparación con Midnight Request Line queda en el podcast; Midnight Request Line sigue en la lista.</description>
+      <pubDate>Fri, 11 Dec 2026 00:26:36 +0100</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/nota-al-dia-2026-12-10.mp3" length="421389" type="audio/mpeg"/>
+      <itunes:duration>35</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
