@@ -18,30 +18,30 @@
     <itunes:category text="Music"/>
     <itunes:type>episodic</itunes:type>
     <item>
-      <guid isPermaLink="false">c-kahn-001</guid>
-      <title>Kahn - Jouhatsu</title>
-      <description>Jouhatsu, de Kahn, del álbum Past Life, que salió en mayo de 2026 en Deep Medi. Kahn, de Bristol, dijo que quería volver al sonido de sus primeros tiempos con este disco, pero con algo contemporáneo.</description>
-      <pubDate>Thu, 10 Dec 2026 07:05:00 -0000</pubDate>
-      <enclosure url="https://ikekres.github.io/notas-digging/episodios/Kahn.mp3" length="242733" type="audio/mpeg"/>
-      <itunes:duration>15</itunes:duration>
+      <guid isPermaLink="false">0a-001</guid>
+      <title>Intro: esto es dubstep comentado</title>
+      <description>Esto es dubstep comentado. Suena tu playlist de dubstep y, antes de algunos temas, una voz cuenta de dónde viene, quién lo hizo o por qué importa. No es una clase ni una versión oficial: es un punto de partida, con fuentes, que tú contrastas y corriges.</description>
+      <pubDate>Tue, 08 Dec 2026 19:23:20 -0000</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/0A-intro.mp3" length="293805" type="audio/mpeg"/>
+      <itunes:duration>18</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <guid isPermaLink="false">c-burial-002</guid>
-      <title>Burial - Archangel (Untrue)</title>
-      <description>Archangel es de Untrue, el segundo disco de Burial, de 2007, en Hyperdub. Te hablo sobre todo del álbum: de esta pista, una reseña de la BBC dice solo que suena ominosa. Burial seguía siendo anónimo, y el disco vuelve al garage de los noventa, más oscuro, con reverb y voces manipuladas. Dos críticos</description>
-      <pubDate>Thu, 10 Dec 2026 07:04:00 -0000</pubDate>
-      <enclosure url="https://ikekres.github.io/notas-digging/episodios/Burial.mp3" length="433197" type="audio/mpeg"/>
-      <itunes:duration>27</itunes:duration>
+      <guid isPermaLink="false">0b-002</guid>
+      <title>Contexto: garage, grime y dubstep</title>
+      <description>Para situarte: el UK garage, de los noventa, es la base. Ritmos con swing y voces cortadas, hacia 130 beats por minuto. De ahí salen dos hijos, los dos de Londres, a principios de los 2000. El grime nace como reacción al garage más pop: MCs rapeando sobre ritmos secos y agresivos, hacia 140. El dubs</description>
+      <pubDate>Thu, 10 Dec 2026 07:00:00 -0000</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/0B-contexto.mp3" length="701613" type="audio/mpeg"/>
+      <itunes:duration>43</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <guid isPermaLink="false">c-night-003</guid>
-      <title>Benga y Coki - Night</title>
-      <description>Night, de Benga y Coki. Coki viene de DMZ, la fiesta de Brixton. Fue el sencillo de dubstep más vendido de 2007, según una revista de la época, y mucha gente recuerda ese pitido que baja, como un canto de pájaro. Apareció en la primavera de 2007 y se editó oficialmente a principios de 2008. Benga di</description>
-      <pubDate>Thu, 10 Dec 2026 07:03:00 -0000</pubDate>
-      <enclosure url="https://ikekres.github.io/notas-digging/episodios/Night.mp3" length="426285" type="audio/mpeg"/>
-      <itunes:duration>26</itunes:duration>
+      <guid isPermaLink="false">c-comparacion-003</guid>
+      <title>Comparación: Eskimo y Midnight Request Line</title>
+      <description>Acabas de oír Eskimo, de Wiley, y ahora va Midnight Request Line, de Skream. Escucha la diferencia. Eskimo suena frío, con sintetizadores como de nave espacial, un bajo que retumba y ritmos bruscos, hechos para que un MC rapee encima. Midnight Request Line es más mínimo: un bajo grave que domina, un</description>
+      <pubDate>Thu, 10 Dec 2026 07:01:00 -0000</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/comparacion.mp3" length="605613" type="audio/mpeg"/>
+      <itunes:duration>37</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
@@ -54,30 +54,57 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <guid isPermaLink="false">c-comparacion-005</guid>
-      <title>Comparación: Eskimo y Midnight Request Line</title>
-      <description>Acabas de oír Eskimo, de Wiley, y ahora va Midnight Request Line, de Skream. Escucha la diferencia. Eskimo suena frío, con sintetizadores como de nave espacial, un bajo que retumba y ritmos bruscos, hechos para que un MC rapee encima. Midnight Request Line es más mínimo: un bajo grave que domina, un</description>
-      <pubDate>Thu, 10 Dec 2026 07:01:00 -0000</pubDate>
-      <enclosure url="https://ikekres.github.io/notas-digging/episodios/comparacion.mp3" length="605613" type="audio/mpeg"/>
+      <guid isPermaLink="false">c-night-005</guid>
+      <title>Benga y Coki - Night</title>
+      <description>Night, de Benga y Coki. Coki viene de DMZ, la fiesta de Brixton. Fue el sencillo de dubstep más vendido de 2007, según una revista de la época, y mucha gente recuerda ese pitido que baja, como un canto de pájaro. Apareció en la primavera de 2007 y se editó oficialmente a principios de 2008. Benga di</description>
+      <pubDate>Thu, 10 Dec 2026 07:03:00 -0000</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/Night.mp3" length="426285" type="audio/mpeg"/>
+      <itunes:duration>26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <guid isPermaLink="false">c-burial-006</guid>
+      <title>Burial - Archangel (Untrue)</title>
+      <description>Archangel es de Untrue, el segundo disco de Burial, de 2007, en Hyperdub. Te hablo sobre todo del álbum: de esta pista, una reseña de la BBC dice solo que suena ominosa. Burial seguía siendo anónimo, y el disco vuelve al garage de los noventa, más oscuro, con reverb y voces manipuladas. Dos críticos</description>
+      <pubDate>Thu, 10 Dec 2026 07:04:00 -0000</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/Burial.mp3" length="433197" type="audio/mpeg"/>
+      <itunes:duration>27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <guid isPermaLink="false">c-kahn-007</guid>
+      <title>Kahn - Jouhatsu</title>
+      <description>Jouhatsu, de Kahn, del álbum Past Life, que salió en mayo de 2026 en Deep Medi. Kahn, de Bristol, dijo que quería volver al sonido de sus primeros tiempos con este disco, pero con algo contemporáneo.</description>
+      <pubDate>Thu, 10 Dec 2026 07:05:00 -0000</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/Kahn.mp3" length="242733" type="audio/mpeg"/>
+      <itunes:duration>15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <guid isPermaLink="false">c-curfew-totentanz-008</guid>
+      <title>Kahn - Curfew y Totentanz (Past Life)</title>
+      <description>Los dos que vienen ahora, Curfew y Totentanz, son más Kahn del Past Life, el mismo disco del que salía Jouhatsu. Ya te contamos que Kahn quería volver a su sonido de siempre con este álbum. Pues yo te lo traduzco: este es un disco de un productor que ya no tiene nada que demostrar. Curfew abre el ál</description>
+      <pubDate>Thu, 10 Dec 2026 10:52:40 -0000</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/Curfew-Totentanz.mp3" length="373533" type="audio/mpeg"/>
+      <itunes:duration>40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <guid isPermaLink="false">c-mythm-009</guid>
+      <title>MYTHM - Revenge y Whispers</title>
+      <description>Ahora suenan dos temas del mismo EP: Revenge y Whispers, de MYTHM. MYTHM es Mikey Miele, productor de Vancouver, y este EP salió en marzo de 2026 en Deep Medi, el sello de Mala. Según sus propias palabras, es ese sonido 140 clásico que sus seguidores conocen. Revenge es el corte principal. Y Whisper</description>
+      <pubDate>Thu, 10 Dec 2026 10:52:40 -0000</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/MYTHM.mp3" length="265629" type="audio/mpeg"/>
+      <itunes:duration>32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <guid isPermaLink="false">c-comfy-010</guid>
+      <title>Wraz - Comfy (con Rakjay)</title>
+      <description>Y cierra la tanda Comfy, de Wraz con Rakjay. Wraz es francocanadiense, de la zona de Montreal, y de los productores más prolíficos de la escena norteamericana actual: según su propia bio, lleva más de cincuenta lanzamientos solo en 2026. Este tema abre su segundo EP en Deep Medi, de agosto de 2026, </description>
+      <pubDate>Thu, 10 Dec 2026 10:52:40 -0000</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/Comfy.mp3" length="373149" type="audio/mpeg"/>
       <itunes:duration>37</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <guid isPermaLink="false">0b-006</guid>
-      <title>Contexto: garage, grime y dubstep</title>
-      <description>Para situarte: el UK garage, de los noventa, es la base. Ritmos con swing y voces cortadas, hacia 130 beats por minuto. De ahí salen dos hijos, los dos de Londres, a principios de los 2000. El grime nace como reacción al garage más pop: MCs rapeando sobre ritmos secos y agresivos, hacia 140. El dubs</description>
-      <pubDate>Thu, 10 Dec 2026 07:00:00 -0000</pubDate>
-      <enclosure url="https://ikekres.github.io/notas-digging/episodios/0B-contexto.mp3" length="701613" type="audio/mpeg"/>
-      <itunes:duration>43</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <guid isPermaLink="false">0a-007</guid>
-      <title>Intro: esto es dubstep comentado</title>
-      <description>Esto es dubstep comentado. Suena tu playlist de dubstep y, antes de algunos temas, una voz cuenta de dónde viene, quién lo hizo o por qué importa. No es una clase ni una versión oficial: es un punto de partida, con fuentes, que tú contrastas y corriges.</description>
-      <pubDate>Tue, 08 Dec 2026 19:23:20 -0000</pubDate>
-      <enclosure url="https://ikekres.github.io/notas-digging/episodios/0A-intro.mp3" length="293805" type="audio/mpeg"/>
-      <itunes:duration>18</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
