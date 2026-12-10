@@ -107,5 +107,14 @@
       <itunes:duration>37</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <guid isPermaLink="false">c-whitepeach-011</guid>
+      <title>White Peach: Frost, NINA, Hebbe y BLOCKLAB</title>
+      <description>Los cuatro temas que vienen ahora son todos del mismo sello: White Peach, un sello de Londres fundado en 2011 que hoy es de lo más fino del 140 actual. El primero, Chasm, es de Frost con Mystic State, de un EP de marzo de 2026. Detrás suenan NINA, Hebbe y BLOCKLAB, también de White Peach, casi segui</description>
+      <pubDate>Thu, 10 Dec 2026 13:29:11 -0000</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/WhitePeach.mp3" length="318213" type="audio/mpeg"/>
+      <itunes:duration>33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
