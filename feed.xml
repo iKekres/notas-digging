@@ -18,6 +18,15 @@
     <itunes:category text="Music"/>
     <itunes:type>episodic</itunes:type>
     <item>
+      <guid isPermaLink="false">nota-al-dia-2026-12-13</guid>
+      <title>Nota al día · 2026-12-13</title>
+      <description>Nota para arrancar la semana. Sin cambios en la lista desde la última nota: no han salido ni entrado temas. Propuesta de escucha: fíjate en cómo cambia el peso del bajo y el espacio que dejan los ritmos, de Midnight Request Line a los temas de White Peach.</description>
+      <pubDate>Mon, 14 Dec 2026 02:40:06 +0100</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/nota-al-dia-2026-12-13.mp3" length="478607" type="audio/mpeg"/>
+      <itunes:duration>30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <guid isPermaLink="false">nota-al-dia-2026-12-10</guid>
       <title>Nota al día · 2026-12-10</title>
       <description>Primera actualización de Notas de digging. Repasamos Past Life de Kahn, Revenge de MYTHM, Comfy de Wraz con Rakjay, Gorgon Sound de Horsepower Productions y el sello White Peach. Salen Eskimo, Chasm y Swang. La comparación con Midnight Request Line queda en el podcast; Midnight Request Line sigue en la lista.</description>
