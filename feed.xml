@@ -18,6 +18,15 @@
     <itunes:category text="Music"/>
     <itunes:type>episodic</itunes:type>
     <item>
+      <guid isPermaLink="false">nota-al-dia-2026-12-14</guid>
+      <title>Nota al día · 2026-12-14</title>
+      <description>Nota al día. Sale Anti War Dub de Mala y su comentario, que sigue disponible en el podcast. La lista queda con quince temas y nueve comentarios.</description>
+      <pubDate>Tue, 15 Dec 2026 02:26:45 +0100</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/nota-al-dia-2026-12-14.mp3" length="287182" type="audio/mpeg"/>
+      <itunes:duration>18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <guid isPermaLink="false">nota-al-dia-2026-12-13</guid>
       <title>Nota al día · 2026-12-13</title>
       <description>Nota para arrancar la semana. Sin cambios en la lista desde la última nota: no han salido ni entrado temas. Propuesta de escucha: fíjate en cómo cambia el peso del bajo y el espacio que dejan los ritmos, de Midnight Request Line a los temas de White Peach.</description>
