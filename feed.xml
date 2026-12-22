@@ -18,6 +18,15 @@
     <itunes:category text="Music"/>
     <itunes:type>episodic</itunes:type>
     <item>
+      <guid isPermaLink="false">nota-al-dia-2026-12-21</guid>
+      <title>Nota al día · 2026-12-21</title>
+      <description>Una pauta de escucha para la semana: Night de Benga y Coki y Archangel de Burial. Dos temas que ya están en la lista, para escuchar qué marca el pulso en cada uno.</description>
+      <pubDate>Tue, 22 Dec 2026 02:54:06 +0100</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/nota-al-dia-2026-12-21.mp3" length="627506" type="audio/mpeg"/>
+      <itunes:duration>31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <guid isPermaLink="false">nota-al-dia-2026-12-14</guid>
       <title>Nota al día · 2026-12-14</title>
       <description>Nota al día. Sale Anti War Dub de Mala y su comentario, que sigue disponible en el podcast. La lista queda con quince temas y nueve comentarios.</description>
