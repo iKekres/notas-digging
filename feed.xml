@@ -18,6 +18,33 @@
     <itunes:category text="Music"/>
     <itunes:type>episodic</itunes:type>
     <item>
+      <guid isPermaLink="false">techstep-intro-2026-12-26</guid>
+      <title>Techstep: sigue la caja</title>
+      <description>Vera y Nico abren una escucha del techstep siguiendo la caja y el bajo. Fuente: Simon Reynolds, The Wire, junio de 1996.</description>
+      <pubDate>Sat, 26 Dec 2026 12:58:43 +0100</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/techstep-intro-2026-12-26-8434a26e87.mp3" length="472755" type="audio/mpeg"/>
+      <itunes:duration>29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <guid isPermaLink="false">techstep-droid-2026-12-26</guid>
+      <title>TRACE, Ed Rush y Nico: Droid</title>
+      <description>Vera y Nico siguen la batería de Droid, de TRACE, Ed Rush y Nico. Fuente: Torque, editado en 1997, en el catálogo de No U-Turn.</description>
+      <pubDate>Sat, 26 Dec 2026 12:58:42 +0100</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/techstep-droid-2026-12-26-49568cc37f.mp3" length="406300" type="audio/mpeg"/>
+      <itunes:duration>25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <guid isPermaLink="false">techstep-compound-2026-12-26</guid>
+      <title>Ed Rush y Optical: Compound</title>
+      <description>Vera y Nico vuelven a Compound, de Ed Rush y Optical, y escuchan cómo conviven el bajo y la caja. Fuente: Wormhole, Virus Recordings, 1998.</description>
+      <pubDate>Sat, 26 Dec 2026 12:58:41 +0100</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/techstep-compound-2026-12-26-ae02d3bead.mp3" length="386656" type="audio/mpeg"/>
+      <itunes:duration>24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <guid isPermaLink="false">nota-al-dia-2026-12-22</guid>
       <title>Nota al día · 2026-12-22</title>
       <description>Dos voces vuelven a Curfew y Totentanz, de Kahn, y proponen un tercer corte: Drawing Breath, del mismo disco, Past Life. Fuente: la nota de Kahn en Bandcamp (29 de mayo de 2026): https://kahn-deepmedi.bandcamp.com/album/past-life</description>
