@@ -18,6 +18,105 @@
     <itunes:category text="Music"/>
     <itunes:type>episodic</itunes:type>
     <item>
+      <guid isPermaLink="false">techstep-prog-intro-2026-12-28</guid>
+      <title>Techstep: del estudio de Acton al dos mil</title>
+      <description>Programa de techstep: del estudio de No-U-Turn en Acton al año dos mil. Vera y Nico, con treinta temas. Fuente: historia y catálogo del sello No-U-Turn, y Simon Reynolds en The Wire, junio de 1996.</description>
+      <pubDate>Sun, 27 Dec 2026 23:45:00 +0100</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/techstep-prog-intro-2026-12-28-4bbac6346b.mp3" length="1494666" type="audio/mpeg"/>
+      <itunes:duration>93</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <guid isPermaLink="false">techstep-prog-note1-2026-12-28</guid>
+      <title>Nota 1 · No-U-Turn, 1995-96</title>
+      <description>Guncheck, Sector 3 y Mothership, de Ed Rush y Nico Sykes. Fuente: catálogo de No-U-Turn.</description>
+      <pubDate>Sun, 27 Dec 2026 23:44:00 +0100</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/techstep-prog-note1-2026-12-28-de8625706b.mp3" length="681735" type="audio/mpeg"/>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <guid isPermaLink="false">techstep-prog-note2-2026-12-28</guid>
+      <title>Nota 2 · Torque, 1997</title>
+      <description>Droid, Technology y Torque, de Torque. Fuente: catálogo de No-U-Turn.</description>
+      <pubDate>Sun, 27 Dec 2026 23:43:00 +0100</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/techstep-prog-note2-2026-12-28-3d6a7688cf.mp3" length="538375" type="audio/mpeg"/>
+      <itunes:duration>34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <guid isPermaLink="false">techstep-prog-note3-2026-12-28</guid>
+      <title>Nota 3 · El sonido sale de No-U-Turn</title>
+      <description>Crystal, Damn Son y Dead by Dawn: el sonido fuera de No-U-Turn. Fuente: catálogo del sello y Renegade Hardware.</description>
+      <pubDate>Sun, 27 Dec 2026 23:42:00 +0100</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/techstep-prog-note3-2026-12-28-e2b86bce36.mp3" length="619041" type="audio/mpeg"/>
+      <itunes:duration>39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <guid isPermaLink="false">techstep-prog-note4-2026-12-28</guid>
+      <title>Nota 4 · Moving Shadow, 1996-97</title>
+      <description>Extra Terrestrial, The Dreamer y Dynamics. Fuente: catálogo de No-U-Turn y Moving Shadow.</description>
+      <pubDate>Sun, 27 Dec 2026 23:41:00 +0100</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/techstep-prog-note4-2026-12-28-820429210a.mp3" length="664181" type="audio/mpeg"/>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <guid isPermaLink="false">techstep-prog-note5-2026-12-28</guid>
+      <title>Nota 5 · Wormhole, primera mitad</title>
+      <description>Mystery Machine, Splinter y Slip Thru, de Wormhole, Virus, mil novecientos noventa y ocho.</description>
+      <pubDate>Sun, 27 Dec 2026 23:40:00 +0100</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/techstep-prog-note5-2026-12-28-5298cae5af.mp3" length="541719" type="audio/mpeg"/>
+      <itunes:duration>34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <guid isPermaLink="false">techstep-prog-note6-2026-12-28</guid>
+      <title>Nota 6 · Wormhole, centro</title>
+      <description>Compound, Fixation y Glass Eye.</description>
+      <pubDate>Sun, 27 Dec 2026 23:39:00 +0100</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/techstep-prog-note6-2026-12-28-ab5490ff22.mp3" length="398777" type="audio/mpeg"/>
+      <itunes:duration>25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <guid isPermaLink="false">techstep-prog-note7-2026-12-28</guid>
+      <title>Nota 7 · Wormhole, cierre</title>
+      <description>Point Blank, Millenium y Wormhole.</description>
+      <pubDate>Sun, 27 Dec 2026 23:38:00 +0100</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/techstep-prog-note7-2026-12-28-c6d8fcb7aa.mp3" length="400031" type="audio/mpeg"/>
+      <itunes:duration>25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <guid isPermaLink="false">techstep-prog-note8-2026-12-28</guid>
+      <title>Nota 8 · 1998 fuera de Virus</title>
+      <description>Industry, de Dom y Roland, y Turbulence, de Moving Fusion.</description>
+      <pubDate>Sun, 27 Dec 2026 23:37:00 +0100</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/techstep-prog-note8-2026-12-28-423f0b94b5.mp3" length="492817" type="audio/mpeg"/>
+      <itunes:duration>31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <guid isPermaLink="false">techstep-prog-note9-2026-12-28</guid>
+      <title>Nota 9 · Tres sellos, 1997-99</title>
+      <description>Piper, The Nine y Bacteria.</description>
+      <pubDate>Sun, 27 Dec 2026 23:36:00 +0100</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/techstep-prog-note9-2026-12-28-4f9a26c832.mp3" length="486130" type="audio/mpeg"/>
+      <itunes:duration>30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <guid isPermaLink="false">techstep-prog-note10-2026-12-28</guid>
+      <title>Nota 10 · 1999-2000</title>
+      <description>Shrapnel, Brain-Scan y Titan: el cierre.</description>
+      <pubDate>Sun, 27 Dec 2026 23:35:00 +0100</pubDate>
+      <enclosure url="https://ikekres.github.io/notas-digging/episodios/techstep-prog-note10-2026-12-28-27224afd39.mp3" length="485712" type="audio/mpeg"/>
+      <itunes:duration>30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <guid isPermaLink="false">techstep-intro-2026-12-26</guid>
       <title>Techstep: sigue la caja</title>
       <description>Vera y Nico abren una escucha del techstep siguiendo la caja y el bajo. Fuente: Simon Reynolds, The Wire, junio de 1996.</description>
